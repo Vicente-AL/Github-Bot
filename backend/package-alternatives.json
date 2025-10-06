@@ -1,0 +1,54 @@
+{
+  "name": "github-bot-backend-alternative-email-services",
+  "description": "Alternative email service dependencies",
+  "note": "Choose ONE of these based on your preferred email service",
+
+  "option1_sendgrid": {
+    "service": "SendGrid",
+    "package": "@sendgrid/mail",
+    "version": "^7.7.0",
+    "free_tier": "100 emails/day",
+    "signup": "https://sendgrid.com",
+    "pros": ["Very reliable", "Good free tier", "Simple API"],
+    "install": "npm install @sendgrid/mail"
+  },
+
+  "option2_resend": {
+    "service": "Resend",
+    "package": "resend",
+    "version": "^2.0.0",
+    "free_tier": "3,000 emails/month",
+    "signup": "https://resend.com",
+    "pros": ["Modern API", "Best free tier", "Developer friendly"],
+    "install": "npm install resend"
+  },
+
+  "option3_mailgun": {
+    "service": "Mailgun",
+    "package": "mailgun.js",
+    "version": "^9.3.0",
+    "free_tier": "5,000 emails/month (first 3 months)",
+    "signup": "https://mailgun.com",
+    "pros": ["Powerful features", "Good documentation"],
+    "install": "npm install mailgun.js form-data"
+  },
+
+  "option4_aws_ses": {
+    "service": "AWS SES",
+    "package": "@aws-sdk/client-ses",
+    "version": "^3.0.0",
+    "free_tier": "62,000 emails/month (if using EC2)",
+    "signup": "https://aws.amazon.com/ses/",
+    "pros": ["Very cheap", "Scalable", "AWS integration"],
+    "install": "npm install @aws-sdk/client-ses"
+  },
+
+  "current_nodemailer": {
+    "service": "Nodemailer (SMTP)",
+    "package": "nodemailer",
+    "version": "^6.9.5",
+    "free_tier": "Depends on your SMTP provider",
+    "pros": ["Works with any SMTP", "No vendor lock-in"],
+    "cons": ["SMTP ports often blocked", "Firewall issues", "Slower"]
+  }
+}
